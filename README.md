@@ -11,13 +11,13 @@ Rules for Robots lets one person direct agents through a whole project by approv
 
 ## Scope
 
-Creation is for work whose result is a picture, a film, a game, or a VR scene rather than software: a logo, a brand, an intro film, illustrations, a game's art. Its first plugin, `rfr-creation`, comes at step 7 of the [rebuild plan](https://github.com/lifelike-and-believable/rules-for-robots/blob/main/docs/rebuild-plan.md), built from the logo and intro-film trials of 2026-11-14:
+Creation is for work whose result is a picture, a film, a game, or a VR scene rather than software: a logo, a brand, an intro film, illustrations, a game's art. Its first plugin, `rfr-creation`, comes at step 7 of the [roadmap](https://github.com/RulesForRobots/rules-for-robots/blob/main/ROADMAP.md), built from the logo and intro-film trials of 2026-11-14:
 
 - **Each approval locks an artifact before a costlier one is made.** A brief before style frames, style frames before a proxy, a proxy before the finished film. Generating is where the money goes, so nothing expensive is made from something unapproved.
 - **Checks are technical conformance only:** sizes, formats, colour values, duration, file names. Whether it is good is the person's call, made on a review page of options at real sizes.
 - **Outside services are expected.** Image and video generation run in services the project declares, within the limits the person approved.
 
-It is the first domain that is not software, so it is also the test that Core's process engine (`rfr-process`) is truly domain-neutral: Creation declares its stages and artifacts, and the engine runs them.
+It is the first domain that is not software, so it is also the test that Core's process engine (`rfr-process`) is truly domain-neutral: Creation says how its work divides and fills the engine's eight stages, and the engine runs them.
 
 Software that happens to draw (a renderer, a game engine plugin) belongs in [rules-for-robots-engineering](https://github.com/RulesForRobots/rules-for-robots-engineering).
 
